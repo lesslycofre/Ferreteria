@@ -34,8 +34,8 @@
             pictureBox1 = new PictureBox();
             label3 = new Label();
             label4 = new Label();
-            label5 = new Label();
-            label6 = new Label();
+            lbLimpiar = new Label();
+            lbCerrar = new Label();
             txtUsuario = new TextBox();
             txtContrasenia = new TextBox();
             btnIniciar = new Button();
@@ -48,7 +48,7 @@
             label1.AutoSize = true;
             label1.Location = new Point(0, 0);
             label1.Name = "label1";
-            label1.Size = new Size(50, 20);
+            label1.Size = new Size(38, 15);
             label1.TabIndex = 0;
             label1.Text = "label1";
             // 
@@ -57,18 +57,19 @@
             label2.AutoSize = true;
             label2.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = SystemColors.ButtonHighlight;
-            label2.Location = new Point(240, 21);
+            label2.Location = new Point(210, 16);
             label2.Name = "label2";
-            label2.Size = new Size(134, 32);
+            label2.Size = new Size(107, 25);
             label2.TabIndex = 1;
             label2.Text = "Ferreteria";
             // 
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(261, 81);
+            pictureBox1.Location = new Point(228, 61);
+            pictureBox1.Margin = new Padding(3, 2, 3, 2);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(73, 52);
+            pictureBox1.Size = new Size(64, 39);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 2;
             pictureBox1.TabStop = false;
@@ -78,9 +79,9 @@
             label3.AutoSize = true;
             label3.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(45, 155);
+            label3.Location = new Point(39, 116);
             label3.Name = "label3";
-            label3.Size = new Size(118, 32);
+            label3.Size = new Size(93, 25);
             label3.TabIndex = 3;
             label3.Text = "Usuario:";
             // 
@@ -89,74 +90,82 @@
             label4.AutoSize = true;
             label4.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(45, 219);
+            label4.Location = new Point(39, 164);
             label4.Name = "label4";
-            label4.Size = new Size(169, 32);
+            label4.Size = new Size(133, 25);
             label4.TabIndex = 4;
             label4.Text = "Contrasenia:";
             // 
-            // label5
+            // lbLimpiar
             // 
-            label5.AutoSize = true;
-            label5.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.ForeColor = SystemColors.ButtonHighlight;
-            label5.Location = new Point(240, 348);
-            label5.Name = "label5";
-            label5.Size = new Size(113, 32);
-            label5.TabIndex = 5;
-            label5.Text = "Limpiar";
+            lbLimpiar.AutoSize = true;
+            lbLimpiar.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbLimpiar.ForeColor = SystemColors.ButtonHighlight;
+            lbLimpiar.Location = new Point(210, 261);
+            lbLimpiar.Name = "lbLimpiar";
+            lbLimpiar.Size = new Size(89, 25);
+            lbLimpiar.TabIndex = 5;
+            lbLimpiar.Text = "Limpiar";
+            lbLimpiar.Click += label5_Click;
             // 
-            // label6
+            // lbCerrar
             // 
-            label6.AutoSize = true;
-            label6.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label6.ForeColor = SystemColors.ButtonHighlight;
-            label6.Location = new Point(479, 21);
-            label6.Name = "label6";
-            label6.Size = new Size(34, 32);
-            label6.TabIndex = 6;
-            label6.Text = "X";
+            lbCerrar.AutoSize = true;
+            lbCerrar.Font = new Font("Times New Roman", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lbCerrar.ForeColor = SystemColors.ButtonHighlight;
+            lbCerrar.Location = new Point(419, 16);
+            lbCerrar.Name = "lbCerrar";
+            lbCerrar.Size = new Size(27, 25);
+            lbCerrar.TabIndex = 6;
+            lbCerrar.Text = "X";
+            lbCerrar.Click += label6_Click;
             // 
             // txtUsuario
             // 
-            txtUsuario.Location = new Point(240, 172);
+            txtUsuario.Location = new Point(210, 129);
+            txtUsuario.Margin = new Padding(3, 2, 3, 2);
             txtUsuario.Name = "txtUsuario";
-            txtUsuario.Size = new Size(125, 27);
+            txtUsuario.Size = new Size(110, 23);
             txtUsuario.TabIndex = 7;
+            txtUsuario.TextChanged += txtUsuario_TextChanged;
             // 
             // txtContrasenia
             // 
-            txtContrasenia.Location = new Point(240, 225);
+            txtContrasenia.Location = new Point(210, 169);
+            txtContrasenia.Margin = new Padding(3, 2, 3, 2);
             txtContrasenia.Name = "txtContrasenia";
-            txtContrasenia.Size = new Size(125, 27);
+            txtContrasenia.Size = new Size(110, 23);
             txtContrasenia.TabIndex = 8;
             // 
             // btnIniciar
             // 
-            btnIniciar.Location = new Point(240, 293);
+            btnIniciar.Location = new Point(210, 220);
+            btnIniciar.Margin = new Padding(3, 2, 3, 2);
             btnIniciar.Name = "btnIniciar";
-            btnIniciar.Size = new Size(94, 29);
+            btnIniciar.Size = new Size(82, 22);
             btnIniciar.TabIndex = 9;
             btnIniciar.Text = "Iniciar";
             btnIniciar.UseVisualStyleBackColor = true;
+            btnIniciar.Click += btnIniciar_Click;
             // 
             // Login
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             AutoSize = true;
             BackColor = Color.FromArgb(0, 0, 64);
-            ClientSize = new Size(572, 473);
+            ClientSize = new Size(500, 355);
             Controls.Add(btnIniciar);
             Controls.Add(txtContrasenia);
             Controls.Add(txtUsuario);
-            Controls.Add(label6);
-            Controls.Add(label5);
+            Controls.Add(lbCerrar);
+            Controls.Add(lbLimpiar);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(pictureBox1);
             Controls.Add(label2);
             Controls.Add(label1);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "Login";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";
@@ -172,8 +181,8 @@
         private PictureBox pictureBox1;
         private Label label3;
         private Label label4;
-        private Label label5;
-        private Label label6;
+        private Label lbLimpiar;
+        private Label lbCerrar;
         private TextBox txtUsuario;
         private TextBox txtContrasenia;
         private Button btnIniciar;
